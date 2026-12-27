@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Uatu</title><meta name="description" content="Uatu is an Android app that keeps a budget and a gym log in your own Google Drive.">
+<style>
+:root{--bg:#f3f5f2;--card:#fff;--ink:#17211c;--mute:#56625b;--line:#dbe2dd;--acc:#0c6a4e;--soft:#dcece4}
+@media (prefers-color-scheme:dark){:root{--bg:#0f1412;--card:#18201c;--ink:#e6ece8;--mute:#9aa8a0;--line:#2b3630;--acc:#68cba4;--soft:#17382c}}
+*{box-sizing:border-box}body{margin:0;font:17px/1.6 system-ui,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink)}
+main,footer{max-width:720px;margin:0 auto;padding:0 20px}header{max-width:720px;margin:0 auto;padding:44px 20px 0;display:flex;gap:14px;align-items:center}
+header svg{width:52px;height:52px;flex:none}header a{color:inherit;text-decoration:none;font-size:22px;font-weight:680}
+h1{font-size:clamp(28px,6vw,38px);line-height:1.18;letter-spacing:-.01em;margin:34px 0 12px;text-wrap:balance}h2{font-size:20px;margin:38px 0 10px}p{margin:0 0 14px;max-width:62ch}.lead{font-size:19px;color:var(--mute)}
+.g{display:grid;grid-template-columns:repeat(auto-fit,minmax(205px,1fr));gap:14px;margin:26px 0}.g div,table{background:var(--card);border:1px solid var(--line);border-radius:14px}.g div{padding:16px 18px}.g b{display:block;margin-bottom:4px}.g span{color:var(--mute);font-size:15.5px}
+ol,ul{padding-inline-start:22px;margin:0 0 14px}li{margin-bottom:8px;max-width:62ch}a{color:var(--acc)}table{width:100%;border-collapse:separate;border-spacing:0;overflow:hidden;font-size:15.5px;margin:14px 0 18px}td,th{text-align:start;vertical-align:top;padding:12px 16px;border-top:1px solid var(--line)}tr:first-child>*{border-top:0}th{font-weight:640;width:34%}
+.todo{background:#fbe9c9;color:#4a3208;border-radius:6px;padding:1px 7px}footer{padding-top:30px;padding-bottom:50px;color:var(--mute);font-size:15px}
+@media (max-width:480px){td,th{display:block;width:auto}td{border-top:0;padding-top:0}}
+</style></head><body>
+<header><svg viewBox="18 18 72 72" aria-hidden="true"><defs><linearGradient id="g" gradientUnits="userSpaceOnUse" x1="54" y1="0" x2="54" y2="108"><stop offset="0" stop-color="#0F7758"/><stop offset="1" stop-color="#084936"/></linearGradient></defs><path d="M54,18C82,18 90,26 90,54C90,82 82,90 54,90C26,90 18,82 18,54C18,26 26,18 54,18Z" fill="url(#g)"/><circle cx="54" cy="60" r="13.5" fill="none" stroke="#fff" stroke-opacity=".28" stroke-width="6.5"/><path d="M54,46.5A13.5,13.5 0 1 1 40.5,60" fill="none" stroke="#8FDDBE" stroke-width="6.5" stroke-linecap="round"/><circle cx="54" cy="60" r="4.6" fill="#F3F5F2"/><path d="M22.5,56C27,39 39,28.5 54,28.5C69,28.5 81,39 85.5,56C78,45.5 67,39.5 54,39.5C41,39.5 30,45.5 22.5,56Z" fill="#F3F5F2"/></svg><a href="index.html">Uatu</a></header>
+<main>
+<h1>Your budget and your training, written down for you</h1>
+<p class="lead">Uatu is an Android app. It reads the messages your bank already sends to your phone and keeps your record in two spreadsheets in your own Google Drive.</p>
+<div class="g"><div><b>Spending</b><span>Payments your bank tells you about are added to your budget, with the shop and a category. You see what is left this month.</span></div><div><b>Gym</b><span>You note your sets. Steps and sleep come from Health Connect if you allow it.</span></div><div><b>An AI, if you want it</b><span>It answers questions about your record and helps you set the app up. Everything else works without it.</span></div></div>
+<h2>Why it asks for Google</h2>
+<ul><li><b>To keep your record.</b> Uatu makes the files “Budget” and “Gym Log” in your Google Drive and writes into them. It can open only the files it made or that you use with it, and nothing else in your Drive.</li><li><b>To know who is asking for the AI.</b> The AI is only for people the maker of Uatu has put on a list, so the app shows a small script of the maker’s your Google address.</li><li><b>To read receipts, only if you connect a mailbox.</b> Uatu can then read mail, and looks for receipts and orders. You can leave this out. This comes with the next version of the app.</li></ul>
+<h2>What it never does</h2>
+<ul><li>It never asks for the password of your bank and can’t move money.</li><li>It never sends the maker a copy of your record.</li><li>It never writes, sends or deletes a mail.</li><li>It shows no advertising and sells nothing.</li></ul>
+<p>If you use the AI, what it needs goes to the company Anthropic. What exactly, and everything else, is on the page <a href="privacy.html">Privacy</a>.</p>
+<h2>How to get it</h2>
+<p>Uatu is given from person to person and is not in the Play Store. It needs Android 8 or newer and a Google account. It is in English and Arabic; some pages are still in English only.</p>
+</main>
+<footer><a href="index.html">Uatu</a> · <a href="privacy.html">Privacy</a></footer>
+</body></html>
